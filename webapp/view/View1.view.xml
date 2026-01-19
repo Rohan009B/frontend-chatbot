@@ -1,0 +1,63 @@
+<mvc:View controllerName="zchatbot.zchatbot.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m" xmlns:unified="sap.ui.unified">
+    <Page id="page" title="AI Chatbot">
+
+    
+  <customHeader>
+    <Bar id="headerBar" design="Header">
+        <contentLeft>
+            <Switch
+                id="themeSwitch"
+                state="false"
+                change="onThemeToggle"/>
+        </contentLeft>
+
+        <contentMiddle>
+            <Title id="headerTitle"
+                text="AI Chatbot "
+                level="H2"/>
+        </contentMiddle>
+    </Bar>
+</customHeader>
+
+    <content>
+
+    <VBox id="chatBox" class="chatContainer" width="90%">
+    
+    <unified:FileUploader
+        id="fileUploader"
+        class="fileUploader"
+        placeholder="Upload a file..."
+        width="100%"
+        change="onFileSelect" />
+
+    <ScrollContainer
+        id="chatScrollContainer"
+        height="450px"
+        vertical="true"
+        class="chatScroll">
+        <VBox id="messagesBox" width="100%" />
+    </ScrollContainer>
+
+    <HBox id="HBox1" class="inputBar" width="100%">
+        <Input
+            id="userInput"
+            width="100%"
+            placeholder="Type your message..."
+            submit="onSendPress" />
+        <Button
+            id="sendBtn"
+            icon="sap-icon://paper-plane"
+            type="Emphasized"
+            press="onSendPress" />
+
+            <Button id="speckbtn"
+                    icon="sap-icon://microphone"
+                    type="Emphasized"
+                    press="onSpeak"/>
+    </HBox>
+</VBox>
+    </content>
+    </Page>
+</mvc:View>

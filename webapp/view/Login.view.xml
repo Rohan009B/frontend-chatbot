@@ -1,0 +1,127 @@
+<mvc:View
+    id="loginView"
+    controllerName="zchatbot.zchatbot.controller.Login"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        id="loginPage"
+        showHeader="false"
+        class="loginPage">
+
+        <VBox
+            id="cardMain"
+            class="lg_wrapper"
+            justifyContent="Center"
+            alignItems="Center"
+            fitContainer="true">
+
+            <HBox
+                id="card"
+                class="lg_card">
+
+                <!-- FORM AREA -->
+               <VBox
+    id="formCard"
+    class="lg_form">
+
+    <VBox
+        id="flipContainer"
+        class="lg_flipContainer">
+
+
+                        <Title
+                            text="Log in"
+                            level="H2"
+                            class="lg_title"/>
+
+                        <HBox class="lg_inputGroup">
+                            <Text text="👤"/>
+                            <Input
+                                id="usernameInput"
+                                placeholder="Username"/>
+                        </HBox>
+
+                        <HBox class="lg_inputGroup">
+                            <Text text="🔒"/>
+                            <Input
+                                id="passwordInput"
+                                type="Password"
+                                placeholder="Password"/>
+                        </HBox>
+
+                        <HBox
+                            class="lg_options"
+                            justifyContent="SpaceBetween">
+                            <CheckBox class="remind" text="Remember Me"/>
+                            <Link  text="Forgot Password?"/>
+                        </HBox>
+
+                        <Button
+                            text="Log in"
+                            class="lg_btn"
+                            press="onLoginPress"/>
+
+                        <Text text="or"/>
+                        <Link
+                            text="Sign up"
+                            press="onFlip"/>
+                    </VBox>
+
+                    <!-- REGISTER -->
+                    <VBox
+                        id="registerForm"
+                        class="lg_register" >
+
+                        <Title
+                            text="Sign up"
+                            level="H2"
+                            class="lg_title"/>
+
+                        <HBox class="lg_inputGroup">
+                            <Text text="👤"/>
+                            <Input placeholder="Full Name"/>
+                        </HBox>
+
+                        <HBox class="lg_inputGroup">
+                            <Text text="📧"/>
+                            <Input
+                                type="Email"
+                                placeholder="Email"/>
+                        </HBox>
+
+                        <HBox class="lg_inputGroup">
+                            <Text text="🔒"/>
+                            <Input
+                                type="Password"
+                                placeholder="Password"/>
+                        </HBox>
+
+                        <Button
+                            text="Register"
+                            class="lg_btn"
+                            press="onLoginPress"/>
+
+                        <HBox>
+                            <Text text="Already have account? "/>
+                            <Link
+                                text="Log in"
+                                press="onFlip"/>
+                        </HBox>
+
+                    </VBox>
+                </VBox>
+
+                <!-- IMAGE -->
+                <VBox
+                    id="imageBox"
+                    class="lg_image">
+                    <Image
+                        src="image/login_side.jpg"
+                        width="90%"/>
+                </VBox>
+
+            </HBox>
+        </VBox>
+    </Page>
+</mvc:View>

@@ -1,0 +1,268 @@
+/* ================= PAGE BACKGROUND ================= */
+.loginPage {
+    background: radial-gradient(circle at top, #0f172a, #020617);
+}
+
+/* ================= CENTER WRAPPER ================= */
+.lg_wrapper {
+    width: 100%;
+    height: 100%;
+}
+
+/* ================= MAIN CARD ================= */
+.lg_card {
+    width: 900px;
+    min-height: 520px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+}
+
+/* ================= FORM SIDE ================= */
+.lg_form {
+    width: 50%;
+    padding: 45px;
+}
+
+/* ================= IMAGE SIDE ================= */
+.lg_image {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lg_image img {
+    border-radius: 18px;
+}
+
+/* ================= TITLE ================= */
+.lg_title {
+    color: #ffffff;
+    margin-bottom: 28px;
+}
+
+/* ================= INPUT GROUP ================= */
+.lg_inputGroup {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    margin-bottom: 18px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ICON TEXT (👤 🔒 📧) */
+.lg_inputGroup .sapMText {
+    font-size: 18px;
+    color: #9ca3af;
+}
+
+/* ================= INPUT ================= */
+.lg_inputGroup .sapMInputBase {
+    width: 100%;
+    background: transparent !important;
+    border: none !important;
+}
+
+/* REMOVE SAPUI5 INPUT WHITE BG */
+.lg_inputGroup .sapMInputBaseInner {
+    background: transparent !important;
+    border: none !important;
+    color: #000000;
+    font-size: 15px;
+}
+
+/* PLACEHOLDER */
+.lg_inputGroup .sapMInputBaseInner::placeholder {
+    color: #9ca3af;
+}
+
+/* FOCUS */
+.lg_inputGroup:focus-within {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.5);
+}
+
+/* ================= OPTIONS ================= */
+.lg_options {
+    margin: 10px 0 20px;
+}
+
+.lg_options .sapMText,
+.lg_options .sapMLnk {
+    color: #9ca3af;
+}
+
+/* ================= BUTTON ================= */
+.lg_btn {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.lg_btn .sapMBtnInner {
+    background: linear-gradient(135deg, #06b6d4, #3b82f6);
+    color: #ffffff;
+    border-radius: 14px;
+    border: none;
+    font-weight: 600;
+}
+
+.lg_btn .sapMBtnInner:hover {
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.5);
+    transform: translateY(-2px);
+}
+
+.sapMText {
+    color: #9ca3af;
+}
+
+.sapMLnk {
+    color: #38bdf8;
+}
+
+.lg_login,
+.lg_register {
+    transition: all 0.4s ease;
+}
+
+
+/* ================= 3D FLIP CARD ================= */
+/* ================= FLIP WRAPPER ================= */
+.lg_flipContainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.9s cubic-bezier(0.4, 0.2, 0.2, 1);
+}
+
+/* Flip trigger */
+.lg_flipContainer.lg_flipped {
+    transform: rotateY(180deg);
+}
+
+/* ================= BOTH SIDES ================= */
+.lg_login,
+.lg_register {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* FRONT */
+.lg_login {
+    transform: rotateY(0deg);
+}
+
+/* BACK */
+.lg_register {
+    transform: rotateY(180deg);
+}
+
+
+.remind {
+    text-shadow: var(--sapContent_TextShadow);
+    color: #9ca3af;
+}
+
+
+
+/* VIEW 1q.css */
+
+
+.chatBubble {
+    padding: 10px 15px;
+    border-radius: 15px;
+    max-width: 80%;
+    word-wrap: break-word;
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.4;
+    position: relative;
+    margin: 5px 0;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* User Bubble (Right Side) */
+.userBubble {
+    background-color: #007bff !important;
+    /* Blue color */
+    color: white !important;
+    border-bottom-right-radius: 2px;
+    /* Teekha kona for tail effect */
+    text-align: left;
+}
+
+/* Bot Bubble (Left Side) */
+.botBubble {
+    background-color: #e9e9eb !important;
+    /* Grey color */
+    color: #333 !important;
+    border-bottom-left-radius: 2px;
+    /* Teekha kona for tail effect */
+    border: 1px solid #ddd;
+}
+
+/* Sender Name Styling */
+.chatBubble strong {
+    font-size: 0.8rem;
+    display: block;
+    margin-bottom: 4px;
+    opacity: 0.8;
+}
+
+
+
+/* Poore chat container ko page ke center mein laane ke liye */
+.chatContainer {
+    max-width: 800px;
+    margin: 2rem auto !important;
+    /* Center alignment with top/bottom margin */
+    padding: 1rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    /* Subtle shadow for depth */
+    border: 1px solid #e5e5e5;
+}
+
+/* Scroll area jisme messages dikhte hain */
+.chatScroll {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    padding: 10px;
+    border: 1px inset #eeeeee;
+}
+
+/* Input area (HBox) ko style karne ke liye */
+.inputBar {
+    gap: 10px;
+    /* Input aur Button ke beech space */
+    padding-top: 10px;
+    align-items: center;
+}
+
+/* File Uploader ko thoda margin dene ke liye */
+.fileUploader {
+    margin-bottom: 1rem;
+}
+
+/* Background adjustment for the whole page */
+.sapMPage {
+    background-color: #f0f2f5 !important;
+}
